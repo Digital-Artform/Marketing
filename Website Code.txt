@@ -1,0 +1,674 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Professional digital marketing consulting and strategy implementation to elevate your business with data-driven solutions.">
+    <meta name="keywords" content="digital marketing, marketing consulting, strategy implementation, SEO, content creation">
+    <title>Marketing Consulting & Strategy Implementation</title>
+    <style>
+        :root {
+            --primary: #ff6a3e;
+            --primaryLight: #ffba43;
+            --secondary: #ffba43;
+            --secondaryLight: #ffba43;
+            --headerColor: #1a1a1a;
+            --bodyTextColor: #4e4b66;
+            --bodyTextColorWhite: #fafbfc;
+            --topperFontSize: clamp(0.8125rem, 1.6vw, 1rem);
+            --headerFontSize: clamp(1.9375rem, 3.9vw, 3.0625rem);
+            --bodyFontSize: 1rem;
+            --sectionPadding: clamp(3.75rem, 7.82vw, 6.25rem); /* Adjusted for consistent vertical padding */
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            line-height: 1.5;
+            color: var(--bodyTextColor);
+        }
+
+        *, *:before, *:after {
+            box-sizing: border-box;
+        }
+
+        h1, h2, h3, h4, h5, h6, p {
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Utility Classes */
+        .cs-container {
+            width: 100%;
+            max-width: 80rem;
+            margin: auto;
+            padding: 0 1rem; /* Horizontal padding for container */
+        }
+
+        .cs-topper {
+            font-size: var(--topperFontSize);
+            line-height: 1.2em;
+            text-transform: uppercase;
+            letter-spacing: .1em;
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 0.25rem;
+            display: block;
+        }
+
+        .cs-title {
+            font-size: var(--headerFontSize);
+            font-weight: 900;
+            line-height: 1.2em;
+            margin: 0 0 1rem 0;
+            color: var(--headerColor);
+        }
+
+        .cs-text, .cs-item-text, .cs-item-p {
+            font-size: var(--bodyFontSize);
+            line-height: 1.5em;
+            width: 100%;
+            max-width: 40.625rem;
+            margin: 0;
+            color: var(--bodyTextColor);
+        }
+        
+        .cs-button-solid, .cs-price-button {
+            display: inline-block;
+            padding: 0.75rem 1.5rem;
+            background-color: var(--primary);
+            color: var(--bodyTextColorWhite);
+            text-decoration: none;
+            font-weight: 700;
+            border-radius: 0.25rem;
+            transition: background-color 0.3s;
+        }
+
+        .cs-button-solid:hover, .cs-price-button:hover {
+            background-color: var(--primaryLight);
+        }
+        
+        .cs-card-group {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+            padding: 0;
+            margin: 0;
+            list-style: none;
+        }
+
+        .cs-item-icon {
+            width: 40px;
+            height: 40px;
+        }
+
+        .cs-h3 {
+            font-size: clamp(1.25rem, 2vw, 1.5625rem);
+            font-weight: 700;
+            color: var(--headerColor);
+            margin: 0;
+        }
+        
+        .cs-ul {
+            list-style-type: none;
+            padding: 0;
+            margin: 1rem auto;
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+            align-items: center;
+            text-align: center;
+            max-width: 40.625rem;
+        }
+        
+        .cs-li {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        
+        /* Section Alternating Backgrounds */
+        section:nth-of-type(odd) {
+            background-color: #ffffff;
+        }
+        
+        section:nth-of-type(even) {
+            background-color: #f4f4f4;
+        }
+        
+        /* Hero Section */
+        #hero-1946 {
+            padding-top: var(--sectionPadding);
+            padding-bottom: var(--sectionPadding);
+        }
+
+        #hero-1946 .cs-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 2rem;
+            text-align: center;
+        }
+
+        #hero-1946 .cs-picture {
+            width: 100%;
+            max-width: 50rem;
+            height: auto;
+            margin: auto;
+        }
+
+        #hero-1946 .cs-picture img {
+            width: 100%;
+            height: auto;
+            display: block;
+            object-fit: cover;
+        }
+
+        #hero-1946 .cs-card-group {
+            width: 100%;
+        }
+
+        #hero-1946 .cs-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+        }
+        
+        @media (min-width: 48rem) {
+            #hero-1946 .cs-container {
+                flex-direction: row;
+                flex-wrap: wrap;
+                justify-content: space-between;
+                text-align: left;
+                align-items: flex-start;
+                gap: 2rem;
+            }
+            #hero-1946 .cs-content,
+            #hero-1946 .cs-picture {
+                flex: 1;
+                min-width: 45%;
+            }
+            #hero-1946 .cs-card-group {
+                flex-direction: row;
+                flex-wrap: wrap;
+                justify-content: space-between;
+                gap: 1.5rem;
+            }
+            #hero-1946 .cs-item {
+                width: 48%;
+            }
+        }
+
+        /* Why Choose Us Section */
+        #why-choose-1821 {
+            padding-top: var(--sectionPadding);
+            padding-bottom: var(--sectionPadding);
+        }
+        
+        #why-choose-1821 .cs-container {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+            align-items: center;
+        }
+
+        #why-choose-1821 .cs-content {
+            text-align: center;
+        }
+
+        #why-choose-1821 .cs-picture {
+            width: 100%;
+            max-width: 36.625rem;
+            height: auto;
+            margin: auto;
+            display: block;
+        }
+
+        #why-choose-1821 .cs-picture img {
+            width: 100%;
+            height: auto;
+            display: block;
+            object-fit: cover;
+        }
+
+        #why-choose-1821 .cs-card-group {
+            width: 100%;
+        }
+
+        #why-choose-1821 .cs-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+        }
+
+        @media only screen and (min-width: 48rem) {
+            #why-choose-1821 .cs-container {
+                flex-direction: row;
+                flex-wrap: wrap;
+                justify-content: space-between;
+                align-items: flex-start;
+            }
+            #why-choose-1821 .cs-content {
+                text-align: left;
+                flex: 1;
+                min-width: 45%;
+            }
+            #why-choose-1821 .cs-picture {
+                order: 1;
+                flex: 1;
+                min-width: 45%;
+            }
+            #why-choose-1821 .cs-card-group {
+                order: 2;
+                flex-direction: row;
+                flex-wrap: wrap;
+                justify-content: space-between;
+                flex: 1;
+                min-width: 45%;
+            }
+            #why-choose-1821 .cs-item {
+                width: 48%;
+            }
+        }
+
+        /* How It Works Section */
+        #steps-889 {
+            padding-top: var(--sectionPadding);
+            padding-bottom: var(--sectionPadding);
+        }
+        
+        #steps-889 .cs-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            gap: 2rem;
+        }
+
+        #steps-889 .cs-content {
+            text-align: center;
+        }
+        
+        #steps-889 .cs-content .cs-text {
+            max-width: 100%;
+            margin: 0 auto;
+        }
+
+        #steps-889 .cs-card-group {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+            align-items: center;
+        }
+
+        #steps-889 .cs-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            gap: 0.5rem;
+        }
+        
+        #steps-889 .cs-h3 {
+            margin-top: 0;
+        }
+
+        #steps-889 .cs-item:not(:last-child)::after {
+            content: '';
+            width: 1px;
+            height: 2rem;
+            background-color: var(--bodyTextColor);
+            margin: 1rem 0;
+        }
+
+        @media (min-width: 48rem) {
+            #steps-889 .cs-card-group {
+                flex-direction: row;
+                justify-content: center;
+                flex-wrap: wrap;
+                gap: 2rem;
+            }
+
+            #steps-889 .cs-item {
+                flex: 1;
+                max-width: 25%;
+                gap: 1rem;
+            }
+
+            #steps-889 .cs-item:not(:last-child)::after {
+                content: none;
+            }
+
+            #steps-889 .cs-item:not(:last-child)::before {
+                content: url('https://csimg.nyc3.cdn.digitaloceanspaces.com/Icons/arrow-curve-right.svg');
+                display: block;
+                position: absolute;
+                right: -2rem;
+                top: 50%;
+                transform: translateY(-50%);
+            }
+            #steps-889 .cs-item {
+                position: relative;
+            }
+        }
+        
+        /* Pricing Section */
+        #pricing-1111 {
+            padding-top: var(--sectionPadding);
+            padding-bottom: var(--sectionPadding);
+        }
+
+        #pricing-1111 .cs-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 2rem;
+            text-align: center;
+        }
+        
+        #pricing-1111 .cs-card-group {
+            width: 100%;
+        }
+
+        #pricing-1111 .cs-item {
+            padding: 2rem;
+            border: 1px solid #ddd;
+            border-radius: 0.5rem;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            transition: transform 0.3s;
+        }
+
+        #pricing-1111 .cs-item.cs-popular {
+            border-color: var(--primary);
+            background-color: #f9f9f9;
+        }
+
+        #pricing-1111 .cs-item:hover {
+            transform: translateY(-0.5rem);
+        }
+
+        #pricing-1111 .cs-package {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--headerColor);
+        }
+
+        #pricing-1111 .cs-price {
+            font-size: 3rem;
+            font-weight: 700;
+            color: var(--primary);
+        }
+
+        @media (min-width: 48rem) {
+            #pricing-1111 .cs-card-group {
+                flex-direction: row;
+                justify-content: space-between;
+                align-items: stretch;
+            }
+            #pricing-1111 .cs-item {
+                flex: 1;
+                margin: 0 0.5rem;
+            }
+        }
+
+        /* Contact Strip */
+        #contact-strip-1111 {
+            padding-top: var(--sectionPadding);
+            padding-bottom: var(--sectionPadding);
+            text-align: center;
+        }
+        
+        #contact-strip-1111 .cs-container {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+            align-items: center;
+        }
+
+        #contact-strip-1111 .cs-stat-group {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+            width: 100%;
+        }
+
+        #contact-strip-1111 .cs-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 0.5rem;
+            text-align: center;
+        }
+
+        #contact-strip-1111 .cs-header {
+            font-weight: 700;
+            color: var(--headerColor);
+        }
+
+        #contact-strip-1111 .cs-link, #contact-strip-1111 .cs-address {
+            color: var(--bodyTextColor);
+            text-decoration: none;
+        }
+
+        #contact-strip-1111 .cs-link:hover {
+            color: var(--primary);
+        }
+        
+        @media (min-width: 48rem) {
+            #contact-strip-1111 .cs-stat-group {
+                flex-direction: row;
+                justify-content: space-around;
+            }
+            #contact-strip-1111 .cs-item {
+                flex: 1;
+                max-width: 30%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <section id="hero-1946">
+        <div class="cs-container">
+            <div class="cs-content">
+                <span class="cs-topper">Your Partner in Growth</span>
+                <h2 class="cs-title">Digital Marketing Consulting and Strategy Implementation</h2>
+                <p class="cs-text">Professional digital marketing services for your business. Creativity, data, and science to take your marketing strategy to the next level.</p>
+                
+            </div>
+            <picture class="cs-picture">
+                <img decoding="async" src="images/heropicture.jpg" alt="Marketing strategy planning session" width="1280" height="510">
+            </picture>
+            <ul class="cs-card-group" role="list">
+                <li class="cs-item">
+                    <img class="cs-item-icon" src="images/consultationicon.jpg" decoding="async" alt="Marketing consultation icon" width="40" height="40" aria-hidden="true">
+                    <div class="cs-text-group">
+                        <h3 class="cs-h3">Marketing Consultation</h3>
+                        <p class="cs-item-text">Audit your marketing channels to see if you need to update or change your strategy. If it's not working, we don't want to use it.</p>
+                    </div>
+                </li>
+                <li class="cs-item">
+                    <img class="cs-item-icon" src="images/scienceicon.jpg" decoding="async" alt="Data and science icon" width="40" height="40" aria-hidden="true">
+                    <div class="cs-text-group">
+                        <h3 class="cs-h3">Data and Science</h3>
+                        <p class="cs-item-text">Research your industry, competitors, and audience. Find the direction your marketing should go. Only data-driven decisions make it into the plan.</p>
+                    </div>
+                </li>
+                <li class="cs-item">
+                    <img class="cs-item-icon" src="images/visionicon.jpg" alt="Build your vision icon" width="40" height="40" aria-hidden="true">
+                    <div class="cs-text-group">
+                        <h3 class="cs-h3">Build Your Vision</h3>
+                        <p class="cs-item-text">After research and planning, execute your vision and enter the next level of business development. You'll see your business transform.</p>
+                    </div>
+                </li>
+                <li class="cs-item">
+                    <img class="cs-item-icon" src="images/testicon.jpg" decoding="async" alt="Test and iterate icon" width="40" height="40" aria-hidden="true">
+                    <div class="cs-text-group">
+                        <h3 class="cs-h3">Test and Iterate</h3>
+                        <p class="cs-item-text">Take your new marketing strategy for a test drive and make changes as needed until it's perfect. Find what doesn't work and get rid of it.</p>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </section>
+    
+    <section id="why-choose-1821">
+        <div class="cs-container">
+            <picture class="cs-picture">
+                <img loading="lazy" decoding="async" src="images/whychooseus.jpg" alt="Why choose us marketing" width="562" height="568">
+            </picture>
+            <div class="cs-content">
+                <span class="cs-topper">Why Choose Us</span>
+                <h2 class="cs-title">Why Choose Our Marketing Services</h2>
+            </div>
+            <ul class="cs-card-group" role="list">
+                <li class="cs-item">
+                    <img class="cs-icon" loading="lazy" decoding="async" src="images/understandscience.jpg" alt="Marketing science icon" width="32" height="32">
+                    <div class="cs-item-wrapper">
+                        <h3 class="cs-h3">We Understand the Science</h3>
+                        <p class="cs-item-text">Marketing is not just about having a cool website or logo. It's about understanding the people that buy your product and what they like.</p>
+                    </div>
+                </li>
+                <li class="cs-item">
+                    <img class="cs-icon" loading="lazy" decoding="async" src="images/custom.jpg" alt="Custom tailored icon" width="32" height="32">
+                    <div class="cs-item-wrapper">
+                        <h3 class="cs-h3">Custom Tailored For Your Business</h3>
+                        <p class="cs-item-text">Each organization we work with has its own research, planning, and implementation. No such thing as one size fits all.</p>
+                    </div>
+                </li>
+                <li class="cs-item">
+                    <img class="cs-icon" loading="lazy" decoding="async" src="images/datadriven.jpg" alt="Data-driven icon" width="32" height="32">
+                    <div class="cs-item-wrapper">
+                        <h3 class="cs-h3">Data-Driven Approaches</h3>
+                        <p class="cs-item-text">Leverage analytics and insights for optimized marketing channel implementation. We choose the best ways to get your business in front of your customers.</p>
+                    </div>
+                </li>
+                <li class="cs-item">
+                    <img class="cs-icon" loading="lazy" decoding="async" src="images/art.png" alt="Creative masterminds icon" width="32" height="32">
+                    <div class="cs-item-wrapper">
+                        <h3 class="cs-h3">Creative Masterminds</h3>
+                        <p class="cs-item-text">We're not scared to push boundaries, and do what nobody else does if you'll let us. We want to be seen and heard.</p>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="steps-889">
+        <div class="cs-container">
+            <div class="cs-content">
+                <span class="cs-topper">Our Process</span>
+                <h2 class="cs-title">How It Works</h2>
+                <p class="cs-text">Get in touch with us and tell us your industry, budget, and goals. We need to know what your vision is.</p>
+            </div>
+            <ul class="cs-card-group" role="list">
+                <li class="cs-item">
+                    <img class="cs-icon" src="https://csimg.nyc3.cdn.digitaloceanspaces.com/Icons%2Ficon-orange.svg" alt="Contact us icon" width="32" height="32" loading="lazy" decoding="async" aria-hidden="true">
+                    <h3 class="cs-h3">Contact Us</h3>
+                    <p class="cs-item-p">Reach out to discuss your marketing needs and goals.</p>
+                </li>
+                <li class="cs-item">
+                    <img class="cs-icon" src="https://csimg.nyc3.cdn.digitaloceanspaces.com/Icons%2Ficon-orange.svg" alt="Initial consultation icon" width="32" height="32" loading="lazy" decoding="async" aria-hidden="true">
+                    <h3 class="cs-h3">Initial Consultation</h3>
+                    <p class="cs-item-p">We evaluate your business and current marketing efforts.</p>
+                </li>
+                <li class="cs-item">
+                    <img class="cs-icon" src="https://csimg.nyc3.cdn.digitaloceanspaces.com/Icons%2Ficon-orange.svg" alt="Strategy development icon" width="32" height="32" loading="lazy" decoding="async" aria-hidden="true">
+                    <h3 class="cs-h3">Strategy Development</h3>
+                    <p class="cs-item-p">We create and execute a tailored marketing strategy.</p>
+                </li>
+            </ul>
+            
+        </div>
+    </section>
+
+    <section id="pricing-1111">
+        <div class="cs-container">
+            <div class="cs-content">
+                <span class="cs-topper">Pricing</span>
+                <h2 class="cs-title">Our Marketing Packages</h2>
+                <p class="cs-text">Disclaimer: I am not a website or social media manager—I’m a marketing strategist. My expertise lies in crafting tailored tactics, strategies, and best practices to elevate your digital marketing. I won’t manage daily operations like website updates, social media posts, phone calls, or chats—hire an assistant for that. My role is to design your digital marketing roadmap and guide you through execution. You’ll implement the strategies or delegate to a freelancer. Think of me as your partner in building a winning strategy, not a full-time operator. (Prices are estimates based on past work and may vary with scope.)</p>
+                <ul class="cs-ul" role="list">
+                    <li class="cs-li">
+                        <img class="cs-icon" aria-hidden="true" loading="lazy" decoding="async" src="https://csimg.nyc3.cdn.digitaloceanspaces.com/Icons/mech-check.svg" alt="Strategy consultation icon" width="24" height="24">
+                        Strategy Consultation
+                    </li>
+                    <li class="cs-li">
+                        <img class="cs-icon" aria-hidden="true" loading="lazy" decoding="async" src="https://csimg.nyc3.cdn.digitaloceanspaces.com/Icons/mech-check.svg" alt="Digital advertising icon" width="24" height="24">
+                        Data Driven Insights
+                    </li>
+                    <li class="cs-li">
+                        <img class="cs-icon" aria-hidden="true" loading="lazy" decoding="async" src="https://csimg.nyc3.cdn.digitaloceanspaces.com/Icons/mech-check.svg" alt="Content creation icon" width="24" height="24">
+                        Custom Tailored Solutions
+                    </li>
+                    <li class="cs-li">
+                        <img class="cs-icon" aria-hidden="true" loading="lazy" decoding="async" src="https://csimg.nyc3.cdn.digitaloceanspaces.com/Icons/mech-check.svg" alt="SEO optimization icon" width="24" height="24">
+                        Creative Designs
+                    </li>
+                    <li class="cs-li">
+                        <img class="cs-icon" aria-hidden="true" loading="lazy" decoding="async" src="https://csimg.nyc3.cdn.digitaloceanspaces.com/Icons/mech-check.svg" alt="Performance analytics icon" width="24" height="24">
+                        Your Marketing Partner
+                    </li>
+                </ul>
+            </div>
+            <ul class="cs-card-group" role="list">
+                <li class="cs-item">
+                    <span class="cs-package">The Strategy Blueprint</span>
+                    <div class="cs-flex-wrapper">
+                        <span class="cs-price">$1,500</span>
+                    </div>
+                    <p class="cs-item-text">Unlock your marketing potential with a deep dive into your business. I’ll analyze your website, social media, SEO, web copy, content, and all marketing channels, identifying strengths and pinpointing actionable improvements. You’ll receive a comprehensive, prioritized plan to transform your digital presence. Implement it yourself to save costs or hire a freelancer to execute—your choice. This is your foundation for growth, delivered with clear next steps.</p>
+                </li>
+                <li class="cs-item cs-popular">
+                    <span class="cs-package">The Growth Accelerator</span>
+                    <div class="cs-flex-wrapper">
+                        <span class="cs-price">$7,500</span>
+                    </div>
+                    <p class="cs-item-text">Everything in the Strategy Blueprint, plus full hands-on implementation. I’ll build or overhaul your website, create 30 days of content for 1-3 social media channels (tailored to your needs), optimize SEO with targeted keywords, craft compelling copy, and design logos/images based on our plan. This turnkey solution saves you time and ensures a polished launch, setting you up to attract leads immediately.</p>
+                </li>
+                <li class="cs-item">
+                    <span class="cs-package">The Lead Explosion Package</span>
+                    <div class="cs-flex-wrapper">
+                        <span class="cs-price">$15,000</span>
+                    </div>
+                    <p class="cs-item-text">Includes the Strategy Blueprint and Growth Accelerator, plus a proven paid ad strategy. I’ll develop and test headlines, ad copy, and optimize campaigns across Google, social platforms, or other digital channels to drive leads. This includes audience building and cold outreach tactics, executed as I would for my own business. You’ll get a ready-to-run ad system designed to maximize ROI and fuel rapid growth.</p>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <div id="contact-strip-1111">
+        <div class="cs-container">
+            <ul class="cs-stat-group" role="list">
+                <li class="cs-item">
+                    <img class="cs-icon" src="https://csimg.nyc3.cdn.digitaloceanspaces.com/Icons/mech-phone.svg" alt="Phone icon" width="35" height="40" loading="lazy" decoding="async" aria-hidden="true">
+                    <div class="cs-flex-group">
+                        <span class="cs-header">Phone</span>
+                        <a href="tel:555-456-7899" class="cs-link">555-555-5555</a>
+                    </div>
+                </li>
+                <li class="cs-item">
+                    <img class="cs-icon" src="https://csimg.nyc3.cdn.digitaloceanspaces.com/Icons/mech-mail.svg" alt="Email icon" width="35" height="40" loading="lazy" decoding="async" aria-hidden="true">
+                    <div class="cs-flex-group">
+                        <span class="cs-header">Email</span>
+                        <a href="mailto:info@yourcompany.com" class="cs-link">info@yourcompany.com</a>
+                    </div>
+                </li>
+                <li class="cs-item">
+                    <img class="cs-icon" src="https://csimg.nyc3.cdn.digitaloceanspaces.com/Icons/mech-pin.svg" alt="Address icon" width="35" height="40" loading="lazy" decoding="async" aria-hidden="true">
+                    <div class="cs-flex-group">
+                        <span class="cs-header">Address</span>
+                        <p class="cs-address">123 Market St, San Francisco, CA 94103</p>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>
